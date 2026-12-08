@@ -151,6 +151,12 @@ dex_import {
 	system_ext_specific: true,
 }
 
+dex_import {
+	name: "tcmclient",
+	owner: "lenovo",
+	jars: ["proprietary/system/framework/tcmclient.jar"],
+}
+
 prebuilt_etc_xml {
 	name: "manifest_android.hardware.drm@1.4-service.widevine",
 	owner: "lenovo",
